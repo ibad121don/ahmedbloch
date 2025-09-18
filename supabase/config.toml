@@ -1,0 +1,4 @@
+project_id = "zjoznfticrqgsyigukps"
+
+[functions.create-checkout]
+verify_jwt = false
